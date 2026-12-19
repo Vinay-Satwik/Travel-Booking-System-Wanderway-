@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WanderWay | Sign Up</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="home.html" class="logo">Wander<span>Way</span></a>
+        <a href="home.html" class="nav-link">Home</a>
+    </header>
+
+    <main class="login-container">
+        <div class="login-card">
+
+            <h1>Create Account</h1>
+            <p class="subtitle">Join WanderWay and start exploring!</p>
+
+            <form action="RegisterServlet" method="post">
+
+                <div class="form-group">
+                    <label for="fullname">Full Name</label>
+                    <input type="text" id="fullname"
+                           name="fullname"
+                           placeholder="Enter your full name"
+                           required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email"
+                           name="email"
+                           placeholder="Enter your email"
+                           required>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password"
+                           name="password"
+                           placeholder="Create a password"
+                           required>
+                </div>
+
+                <div class="form-group">
+                    <label for="confirmPassword">Confirm Password</label>
+                    <input type="password" id="confirmPassword"
+                           name="confirmPassword"
+                           placeholder="Confirm your password"
+                           required>
+                </div>
+
+                <button type="submit" class="btn">
+                    Create Account
+                </button>
+
+            </form>
+
+            <p class="signup-text">
+                Already have an account?
+                <a href="login.html">Login</a>
+            </p>
+
+
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 WanderWay. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
